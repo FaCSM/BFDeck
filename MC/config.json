@@ -1,0 +1,32 @@
+{
+  "buttons": [
+    {"pin": 0, "enabled": true},
+    {"pin": 1, "enabled": true},
+    {"pin": 2, "enabled": true},
+    {"pin": 3, "enabled": true},
+    {"pin": 4, "enabled": true},
+    {"pin": 5, "enabled": true}
+
+  ],
+  "encoder1": {
+    "pin_a": 28,
+    "pin_b": 27,
+    "enabled": true
+  },
+  "encoder2": {
+    "pin_a": 14,
+    "pin_b": 15,
+    "pin_btn": 26,
+    "enabled": true
+  },
+  "led_strip": {
+    "pin": 29,
+    "count": 6,
+    "enabled": false
+  },
+  "debounce_ms": 50,
+  "encoder_poll_ms": 1,
+  "encoder_filter_threshold": 2,
+  "led_update_ms": 50
+}
+
